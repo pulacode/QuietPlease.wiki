@@ -1,4 +1,4 @@
-uiet Please helps you find cafes that fit your mood: quiet corners, power outlets, good Wi-Fi and comfortable seating. This page covers common questions and how to reach us.
+Quiet Please helps you find cafes that fit your mood: quiet corners, power outlets, good Wi-Fi and comfortable seating. This page covers common questions and how to reach us.
 
 ## Contact us
 
@@ -37,7 +37,7 @@ Quiet Please uses your location only to show nearby cafes. If you declined it, y
 
 ## Privacy and terms
 
-- [Privacy policy](PRIVACY_POLICY_URL)
+- [Privacy policy](https://github.com/pulacode/QuietPlease/wiki/Privacy-Page)
 
 ## Report a safety concern
 
