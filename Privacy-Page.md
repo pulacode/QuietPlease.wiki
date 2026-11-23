@@ -30,7 +30,7 @@ We use your information to run your account, show cafes near you, build your ran
 ## 4. Services we use
 
 - **Google Firebase** (Authentication, Firestore database, Storage and Cloud Functions) stores your account and content.
-- **Google Places** supplies cafe information. Your search text and the location you search around are sent to Google through our server so we can get results.
+- **Google Places** supplies cafe information. Your search text and the location you search around are sent to Google Places through our server so we can get results.
 - **Google Cloud Vision** scans uploaded photos for explicit content.
 
 These providers process data for us under their own terms and privacy policies.
@@ -45,7 +45,7 @@ You can turn location off in iOS Settings, change or remove your profile details
 
 ## 7. Children
 
-Quiet Please! is meant to be used and is appropriate for all ages. If there is any information that is inappropriate, please report it in the app or contact us, and we will delete it.
+Quiet Please! is meant to be used and is appropriate for all ages. If you see any inappropriate information, please report it in the app or contact us, and we will delete it.
 
 ## 8. Security
 
